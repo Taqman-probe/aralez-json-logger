@@ -146,7 +146,8 @@ dependencies = [
 
 [[package]]
 name = "aralez-spec"
-version = "0.92.16"
+version = "0.92.15"
+source = "git+https://github.com/Taqman-probe/aralez.git?branch=feature%2Fcustomizable2#982ab2165fd6351066d9151d46b9a2fc9fda048f"
 dependencies = [
  "async-trait",
  "inventory",

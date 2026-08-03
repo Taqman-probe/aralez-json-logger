@@ -21,6 +21,3 @@ log = "0.4.33"
 log4rs = { version = "1.4.0", features = ["rolling_file_appender", "compound_policy", "size_trigger", "fixed_window_roller", "gzip"] }
 noyalib = { version = "0.0.15", features = ["compat-serde-yaml"] }
 serde = { version = "1.0.228", features = ["derive"] }
-
-[patch."https://github.com/Taqman-probe/aralez.git"]
-aralez-spec = { path = "../aralez/crates/aralez-spec" }
